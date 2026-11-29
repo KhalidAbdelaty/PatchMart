@@ -45,6 +45,7 @@ Routes: `/products`, `/product/:id`, `/cart`.
 
 ## Contributing
 
+- Read the rules in [`AGENTS.md`](AGENTS.md) first. They apply to people and agents alike.
 - Work on a branch and open a pull request. Do not push to `main`.
 - Every change needs tests. A bug fix should come with a test that fails
   before the fix and passes after it.
